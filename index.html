@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Работа с аудио, видео, изображениями</title>
+</head>
+
+<body>
+    <h2>Аудио</h2>
+    <audio controls>
+        <source
+            src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/Quantum_Jazz/End_of_Line/Quantum_Jazz_-_07_-_Orbiting_A_Distant_Planet.mp3"
+            type="audio/mpeg">
+    </audio>
+
+    <h2>Видео</h2>
+    <video width="600" controls>
+        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            type="video/mp4">
+    </video>
+
+    <h2>Canvas Графика</h2>
+    <canvas id="myCanvas" width="600" height="200" style="border:1px solid #000;"></canvas>
+    <br>
+    <button id="drawBtn">Нарисовать</button>
+    <button id="animateBtn">Анимировать</button>
+    <button id="stopBtn" style="display:none;">Остановить</button>
+
+    <h2>Загрузка изображений</h2>
+    <input type="file" id="imageUpload" accept="image/*">
+    <br>
+    <canvas id="imageCanvas" width="300" height="200" style="border:1px solid #000;"></canvas>
+    <br>
+    <button id="filterBtn">Применить фильтр</button>
+    <button id="saveBtn">Сохранить</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
